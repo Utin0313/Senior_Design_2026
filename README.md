@@ -98,4 +98,5 @@ This project aims to make rapid diagnostic testing:
 
 By combining AI and hardware, L.R.D.M. has the potential to improve healthcare delivery, especially in underserved and resource-limited environments.
 
+[](./Images/ezgif.com-crop.gif)
 ---
